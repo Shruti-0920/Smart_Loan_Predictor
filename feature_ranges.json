@@ -1,0 +1,47 @@
+{
+  "no_of_dependents": {
+    "min": 0,
+    "max": 5,
+    "step": 1
+  },
+  "income_annum": {
+    "min": 200000,
+    "max": 9900000,
+    "step": 100000
+  },
+  "loan_amount": {
+    "min": 300000,
+    "max": 39500000,
+    "step": 100000
+  },
+  "loan_term": {
+    "min": 2,
+    "max": 20,
+    "step": 2
+  },
+  "cibil_score": {
+    "min": 300,
+    "max": 900,
+    "step": 1
+  },
+  "residential_assets_value": {
+    "min": 0,
+    "max": 29100000,
+    "step": 100000
+  },
+  "commercial_assets_value": {
+    "min": 0,
+    "max": 19400000,
+    "step": 100000
+  },
+  "luxury_assets_value": {
+    "min": 300000,
+    "max": 39200000,
+    "step": 100000
+  },
+  "bank_asset_value": {
+    "min": 0,
+    "max": 14700000,
+    "step": 100000
+  }
+}
